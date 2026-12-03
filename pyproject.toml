@@ -19,3 +19,7 @@ striker-lab = "striker_lab.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["striker_lab*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
