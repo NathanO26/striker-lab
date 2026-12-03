@@ -1,6 +1,26 @@
 # Goal clips to study
 
 ## late-run (2026-12-03)
+- [Tactical working  B- (4 line defensive +2 milieu defensive)/ and B+ (3 attacks + 2 milieu offensive)](https://www.youtube.com/watch?v=6H5eGU-sQB0) 43s, Football Training Session
+
+## back-to-goal (2026-12-03)
+- [5 a side turning techniques](https://www.youtube.com/watch?v=mdyLNfHN7VU) 144s, Ballers
+
+## rebound (2026-12-03)
+- [MNUFC goalie stops goal and rebound goal called offside against Vancouver](https://www.youtube.com/watch?v=Gnc5v523nDY) 25s, Ten Thousand Tangent
+- [Sakuragi shocks everyone with his shot](https://www.youtube.com/watch?v=GJTDxHZtjc0) 28s, Nikesh Thapa
+
+## first-touch (2026-12-03)
+- [STRIKER | FIRST TOUCH - FINISHING | U15 - U16 - U17 - U18 | FOOTBALL - SOCCER | TRAINING - EXERCISE](https://www.youtube.com/watch?v=CBAYTIh2qXI) 86s, Coach Thomas Vlaminck
+- [Striker play](https://www.youtube.com/watch?v=4xSugtL40EQ) 32s, Peter Pak
+
+## dribble (2026-12-03)
+- [Lionel Messi - How to Dribble like me](https://www.youtube.com/watch?v=LVBuaSfDNIM) 159s, LionelMessiFanClub
+
+## off-ball (2026-12-03)
+- [FREE STRIKER: Movement Drills to Release the Striker](https://www.youtube.com/watch?v=rmN2AyuJMvc) 88s, Dr. Goal
+
+## late-run (2026-12-03)
 - [Late Runs into the Box | Elite Football Intelligence](https://www.youtube.com/watch?v=Uobl2qvltvE) 84s, Isaac Pells
 - [Examples of Low Crosses & Box Crosses | Football](https://www.youtube.com/watch?v=5ObTpXEtNGs) 76s, Isaac Pells
 - [Norway's Erling Haaland Bags Two Goals in First Half of His FIFA World Cup™ Debut](https://www.youtube.com/watch?v=pk_d-aFnZ0c) 142s, FOX Sports
