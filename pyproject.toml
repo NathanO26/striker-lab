@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "striker-lab"
+version = "0.1.0"
+description = "Analyse how football strikers score: tracking, measurements, annotated MP4 and plain-English reports."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+  "numpy>=1.24", "scipy>=1.10", "opencv-python>=4.8",
+  "ultralytics>=8.3", "anthropic>=0.40", "yt-dlp>=2024.8.6",
+]
+
+[project.scripts]
+striker-lab = "striker_lab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["striker_lab*"]

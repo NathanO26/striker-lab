@@ -1,0 +1,22 @@
+name: weekly clip finder
+on:
+  schedule:
+    - cron: "0 7 * * 1"      # every Monday 07:00 UTC
+  workflow_dispatch: {}       # lets you run it from the Actions tab
+permissions:
+  contents: write
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install yt-dlp
+      - run: python scripts/collect_clips.py
+      - name: Commit new links
+        run: |
+          git config user.name "clip-finder"
+          git config user.email "actions@users.noreply.github.com"
+          git add clips/links.md || true
+          git diff --cached --quiet || (git commit -m "Add new clip links" && git push)

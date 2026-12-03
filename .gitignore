@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+clips/*
+!clips/links.md
+output/
+*.tracks.pkl
+*.pt
+.env
+*.egg-info/

@@ -1,0 +1,38 @@
+"""Everything the tool analyses, grouped the way a coach would think about it."""
+
+CATEGORIES = [
+    # (group, key, title, what to look for)
+    ("Off the ball", "off_ball", "Off-the-ball movement & head scanning",
+     "Where the striker runs, and how often the head turns to scan the pitch before receiving."),
+    ("Off the ball", "defenders", "Defender positions",
+     "Where defenders stand relative to the striker and the ball."),
+    ("Off the ball", "run_timing", "Timing of runs",
+     "When runs start: late arrivals, runs that start when a defender looks at the ball."),
+    ("Off the ball", "check_away", "Checking away to go forward",
+     "A step toward the ball to pull a defender, then a burst the other way."),
+    ("Off the ball", "waiting_spot", "Where they wait in the box",
+     "Between defenders or on a defender's blind side, not in the middle."),
+    ("Off the ball", "rebound", "Reaction to blocks, saves and rebounds",
+     "Does the striker follow up second balls?"),
+    ("On the ball", "first_touch", "First touch",
+     "Body part used, where the ball goes, away from the defender or into a shooting position."),
+    ("On the ball", "body_shape", "Body shape when receiving",
+     "Side-on or half-turned so they can see the pitch and play forward in one move."),
+    ("On the ball", "touches", "Touches before the shot",
+     "How many touches, and how the ball was set for the stronger foot or the right angle."),
+    ("On the ball", "decision", "Decision: shoot or pass",
+     "What the striker could see, and what you would have done."),
+    ("Finishing", "finishing", "Finishing technique",
+     "Plant foot, head over the ball, contact (inside vs laces) and placement."),
+    ("Finishing", "keeper", "Goalkeeper",
+     "Where the keeper stands and which side the shot goes relative to them."),
+    ("Finishing", "composure", "Composure",
+     "Calm finishers often take a split second longer than expected."),
+    ("Beating & holding off defenders", "beating", "Separation from defenders",
+     "Shoulder drop, change of pace or a slight feint, not just fancy dribbling."),
+    ("Beating & holding off defenders", "holding_off", "Back-to-goal play",
+     "Using body and arms to shield the ball and lay it off."),
+    ("Beating & holding off defenders", "after_loss", "Right after losing the ball",
+     "Press, track back or switch off?"),
+]
+KEYS = [c[1] for c in CATEGORIES]
