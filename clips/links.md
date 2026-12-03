@@ -1,0 +1,43 @@
+# Goal clips to study
+
+## late-run (2026-12-03)
+- [Late Runs into the Box | Elite Football Intelligence](https://www.youtube.com/watch?v=Uobl2qvltvE) 84s, Isaac Pells
+- [Examples of Low Crosses & Box Crosses | Football](https://www.youtube.com/watch?v=5ObTpXEtNGs) 76s, Isaac Pells
+- [Norway's Erling Haaland Bags Two Goals in First Half of His FIFA World Cup™ Debut](https://www.youtube.com/watch?v=pk_d-aFnZ0c) 142s, FOX Sports
+- [Riccardo Calafiori wants to be a striker...](https://www.youtube.com/watch?v=EYqBlxZ3fb0) 45s, FootballComps
+- [Balotelli Failed Trick Shot and Substitution](https://www.youtube.com/watch?v=Ea6t_FCQ6Vc) 64s, Major League Soccer
+- [Samuel Chukwueze vs Valladolid ( La Liga ) 3/11/2020 HD](https://www.youtube.com/watch?v=PDKJxyM0m1s) 29s, Football Insignia
+
+## back-to-goal (2026-12-03)
+- [HOW TO PLAY WITH YOUR BACK TO GOAL🧠 | Striker Series | Kitlab](https://www.youtube.com/watch?v=uz6gZMZaXRg) 137s, The Kit Lab
+- [Back-To-Goal: Striker Turn and Shoot Training *INSANE GOALS*](https://www.youtube.com/watch?v=CIjCwyC6g4I) 45s, LM13
+- [Striker back to goal](https://www.youtube.com/watch?v=mYBWex6nF-Q) 9s, Parmar Sportstraining
+- [Playing with Back to the Goal - Striker Tips Series by IMG Academy Soccer (4 of 5)](https://www.youtube.com/watch?v=bbTtfYx2ZxE) 125s, IMG Academy
+- [Soccer drill for Strikers 🎯💪  1v1 Back to the Goal ⚽ | Hold & Turn 🔥 | coachbetter](https://www.youtube.com/watch?v=NT0Oj3Z2_fg) 69s, coachbetter - You are the game
+- [Exercise Breakdown #1 Striker with Back to Goal](https://www.youtube.com/watch?v=EzJjP3neEyc) 97s, TOCA Football
+
+## rebound (2026-12-03)
+- [GOAL: Zizzo follows up Rimando save for rebound putback | Real Salt Lake vs. Portland Timbers](https://www.youtube.com/watch?v=LjbP4LM3Ig4) 68s, Major League Soccer
+- [GOAL: Clint Dempsey slots one home on a rebound](https://www.youtube.com/watch?v=vTIOCuuMDL8) 50s, Seattle Sounders FC
+- [Goalkeeper celebrates prematurely before penalty spins back into goal](https://www.youtube.com/watch?v=lMQ-lwTi7WU) 34s, Guardian Football
+- [Shay's shot off goal - rebound and score by CJ](https://www.youtube.com/watch?v=vtAuVvqcDYs) 13s, bsballjunkie77
+- [Was The Ref Right?  Offside after rebound?](https://www.youtube.com/watch?v=YU9Ash1VpFg) 50s, Video Guy
+- [Haaland rebound goals are crazy!!!](https://www.youtube.com/watch?v=STM4RuU9KMM) 32s, Pecs Football 
+- [Follow your shot!](https://www.youtube.com/watch?v=MkKZxrH3Fuk) 7s, Starfire Sports
+- [How to Handle a Rebound - Goalkeeper Tips](https://www.youtube.com/watch?v=NTl-EjJCKV8) 119s, Best Soccer Tricks
+
+## first-touch (2026-12-03)
+- [Clean Finishing & Perfect First Touches | The Specialist ft Simon Cox](https://www.youtube.com/watch?v=W7zcSuNTYhQ) 171s, Soccer AM
+- [First touch, turn and quick finish youth soccer striker drill.](https://www.youtube.com/watch?v=d91_8mjDTAk) 64s, soccer jewels
+- [Soccer Striker School](https://www.youtube.com/watch?v=jRDslETmGKc) 82s, Soccer Videos
+- [Striker First touch.mp4](https://www.youtube.com/watch?v=6_8lu8An_ZY) 52s, razza7691
+
+## off-ball (2026-12-03)
+- [4 Striker Movements You Must Know | How Smart Strikers Create Goals](https://www.youtube.com/watch?v=HClv_HlD43I) 178s, Football X-Ray
+
+## composure (2026-12-03)
+- [Finishing Drill: First Touch & 1v1 | 2 Variations | Football/Soccer Training](https://www.youtube.com/watch?v=mV4hmg-zwBg) 81s, AD Football Training Videos
+- [10 Essential Skills Every Top Striker Need #soccer #football #viralvideo](https://www.youtube.com/watch?v=VqXJ07kff2Y) 68s, soccerguru
+- [Finishing Drills For Strikers | Mastering Far Angle Goals 📐🔥](https://www.youtube.com/watch?v=Vpd_sutC7g4) 65s, Adanu Edeh
+- [The Very End](https://www.youtube.com/watch?v=MrjW9r1ONA8) 92s, Release - Topic
+- [STRIKERS… this one is for you 🎯⚽](https://www.youtube.com/watch?v=V4ytAMHjGGA) 48s, Football Training Technology
