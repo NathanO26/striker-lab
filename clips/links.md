@@ -1,5 +1,8 @@
 # Goal clips to study
 
+## rebound (2026-12-04)
+- [Iain's rebound off Theo's free kick](https://www.youtube.com/watch?v=YRX_BxXFks0) 17s, Backyard Stars
+
 ## late-run (2026-12-03)
 - [Tactical working  B- (4 line defensive +2 milieu defensive)/ and B+ (3 attacks + 2 milieu offensive)](https://www.youtube.com/watch?v=6H5eGU-sQB0) 43s, Football Training Session
 
