@@ -1,5 +1,15 @@
 # Goal clips to study
 
+## late-run (2026-12-07)
+- [3 Fun Shooting Games | Football - Soccer Exercises | U13 - U14 - U15 - U16](https://www.youtube.com/watch?v=4lw2e_dTXbU) 148s, Coach Thomas Vlaminck
+
+## back-to-goal (2026-12-07)
+- [Maurinho Striker back to goal](https://www.youtube.com/watch?v=8e3fvh70URY) 13s, Parmar Sportstraining
+- [Checking Back, Turn, Thru Ball   Henry Jenks   2025   Striker](https://www.youtube.com/watch?v=xVKZEOp4Lo0) 14s, Henry Jenks
+
+## off-ball (2026-12-07)
+- [Alan Irvine Coaching Point - Striker Movement Off The Ball](https://www.youtube.com/watch?v=XQquwhceGHM) 57s, The Coaching Manual
+
 ## rebound (2026-12-04)
 - [Iain's rebound off Theo's free kick](https://www.youtube.com/watch?v=YRX_BxXFks0) 17s, Backyard Stars
 
