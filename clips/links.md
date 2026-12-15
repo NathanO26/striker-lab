@@ -1,5 +1,16 @@
 # Goal clips to study
 
+## late-run (2026-12-15)
+- [The $200,000 Long Shots of Ronaldo](https://www.youtube.com/watch?v=MV6rZOPoOpw) 68s, King11
+
+## rebound (2026-12-15)
+- [Alan Gordon Goal Own His Own Rebound (2012)](https://www.youtube.com/watch?v=Laf33K9X2OQ) 54s, American Soccer Archive
+- [follow up goal](https://www.youtube.com/watch?v=kJTiB0cmz7g) 10s, Peggy Larson
+
+## first-touch (2026-12-15)
+- [Amelia Scores on her First Touch as Striker](https://www.youtube.com/watch?v=Ov0GciMjC04) 26s, 
+- [Lukaku the PeRfEcT StRiKeR (FIRST TOUCH IS HORRIBLE) 2018](https://www.youtube.com/watch?v=Do-k5YMegwM) 77s, 
+
 ## late-run (2026-12-07)
 - [3 Fun Shooting Games | Football - Soccer Exercises | U13 - U14 - U15 - U16](https://www.youtube.com/watch?v=4lw2e_dTXbU) 148s, Coach Thomas Vlaminck
 
