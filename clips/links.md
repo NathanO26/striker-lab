@@ -1,5 +1,19 @@
 # Goal clips to study
 
+## back-to-goal (2026-12-21)
+- [How to Defend a Striker With Their Back to Goal ⚽ Football Defending Drill](https://www.youtube.com/watch?v=S4pgXQvEr-A) 51s, PavFunBall Academy
+
+## rebound (2026-12-21)
+- [Penalty Kick Rebound Rules](https://www.youtube.com/watch?v=S-MvuxVAjfw) 166s, Understand Soccer
+
+## dribble (2026-12-21)
+- [Score a goal | dribbling](https://www.youtube.com/watch?v=yN9x-_Nsmpg) 15s, Spidey
+
+## composure (2026-12-21)
+- [Hope and Determination](https://www.youtube.com/watch?v=ZinW-R3MyzU) 160s, Kevin Penkin - Topic
+- [Enter the Stadium](https://www.youtube.com/watch?v=upjMD0X0CRk) 112s, Kevin Penkin - Topic
+- [Micheal-King Oyeyemi | Clinical Striker | Goal Highlights & Attacking Play 2025](https://www.youtube.com/watch?v=0cDTq-kCANs) 104s, Micheal-king Oyeyemi
+
 ## late-run (2026-12-15)
 - [The $200,000 Long Shots of Ronaldo](https://www.youtube.com/watch?v=MV6rZOPoOpw) 68s, King11
 
