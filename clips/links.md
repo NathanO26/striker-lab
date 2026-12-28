@@ -1,5 +1,22 @@
 # Goal clips to study
 
+## late-run (2026-12-28)
+- [Erling Haaland's First Ever FIFA World Cup Goal | Iraq 1-4 Norway](https://www.youtube.com/watch?v=QhJ4xioXkdU) 12s, FIFA
+- [Striker Finishing Drill U12-U14 | Score With Instinct in the Box](https://www.youtube.com/watch?v=03lFBC16TmU) 33s, Coaches Training Room
+- [Liam Delap CRAZY Goal! 🔥 ROCKET vs Aston Villa | Nottingham Forest 1-0 Villa](https://www.youtube.com/watch?v=81hrxkwWq_8) 44s, Waqify Football
+
+## back-to-goal (2026-12-28)
+- [⚽️🥅 EFFECTIVE TURN & FINISHING FOR STRIKERS 🔥😳](https://www.youtube.com/watch?v=hz3IiFBnTbc) 11s, Ogbonna Soccer Training
+
+## rebound (2026-12-28)
+- [Score More Goals This Season - Scoring From Rebounds](https://www.youtube.com/watch?v=KigdBuTlY28) 96s, MD FOOTBALL
+- [MLS - No Offside - Gaining an Advantage - Rebound off Keeper](https://www.youtube.com/watch?v=TOQj1IIydDc) 50s, theRefLink
+
+## composure (2026-12-28)
+- [Great Goal. Excellent Finish. Composure in the Box.](https://www.youtube.com/watch?v=ChJ4LRqn8Fo) 26s, Christian Vallejos
+- [Finishing & quick movement infront of the goal | improve your game](https://www.youtube.com/watch?v=P85aDL4n9TA) 32s, Oron Football
+- [Good: Composure in tight spaces (GSIS)](https://www.youtube.com/watch?v=ieTcbqp-MBs) 25s, KIS Varsity Boys Soccer
+
 ## back-to-goal (2026-12-21)
 - [How to Defend a Striker With Their Back to Goal ⚽ Football Defending Drill](https://www.youtube.com/watch?v=S4pgXQvEr-A) 51s, PavFunBall Academy
 
